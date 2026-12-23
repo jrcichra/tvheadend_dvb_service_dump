@@ -17,6 +17,6 @@
     "puppeteer": "^24.0.0"
   },
   "devDependencies": {
-    "npm-check-updates": "^18.0.0"
+    "npm-check-updates": "^23.0.0"
   }
 }
