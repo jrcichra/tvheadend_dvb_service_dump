@@ -14,7 +14,7 @@
     "args": "^5.0.3",
     "download": "^8.0.0",
     "glob": "^14.0.0",
-    "puppeteer": "^24.0.0"
+    "puppeteer": "^26.0.0"
   },
   "devDependencies": {
     "npm-check-updates": "^18.0.0"
